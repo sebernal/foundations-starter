@@ -17,8 +17,11 @@ Identify any errors in this code. How can these errors be fixed?
 
 If these errors were to be fixed, what would this code print?
 
+<<<<<<< HEAD
 [Instructions for activity: This activity will be presented on a google slide. On the left will be the code and the prompt will be
 displayed on the right. Ask students to look over the code and identify errors. Then tell them to look at the prompt and determine
 what the print out will look like based on the code and file.]  
 
+=======
+>>>>>>> fd8a7ad2a0fdd421200c39130e8757712042a2a7
 
