@@ -314,27 +314,3 @@ try again
 Choose one option: a, b, or c: c
 ```
 
-# Grading
-
-
-## Grading criteria:
-
-### General
-The submission:
-
-  * **IMPORTANT**: If your code does not compile, you get 0% of your grade so make sure you run your code often (to avoid syntax or runtime errors) and you always have it in a "running" state, even if it does not get the desired results.
-  * Your grade will be the percentage of tests you pass.
-  * You have any imports on the top, you added Docstrings (or -5%),
-  * You added a few small but informative comments (or -5%)
-
-  ### Operations
-
-  The program:
-
-    * Passes all 14 tests (or lose ~7% per missed test).
-
-  Note: before submitting, you should check all the boxes that you actually completed like this:
-
-    - [x] this is a checked box
-
-  The submission (check boxes after you complete each step):
