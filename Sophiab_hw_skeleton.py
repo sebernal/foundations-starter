@@ -10,7 +10,7 @@ points = 0
 #DO NOT MODIFY ABOVE THIS LINE
 #_______________________________
 
-def ask_question(): #No input, one output
+def rand_question(): #No input, one output
     '''Add your docstring here'''
     
     #TODO: Add your own code here
@@ -31,10 +31,9 @@ def check_answer(): #two inputs, no output
     
 def main():
     '''Add your docstring here'''
-    
-    
-    #TODO: Add your own code here
-
+    while True:
+        #TODO: Add your own code here
+        pass
 
     
 #DO NOT MODIFY ANYTHING BELOW THIS LINE
