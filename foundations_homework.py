@@ -7,12 +7,16 @@ trivia_dict = {
     'Who was the first president of the U.S.?' : 'George Washington'}
 points = 0
 
-def ask_question():
+def rand_question():
+    '''Use the random module to select a questions from the list of keys
+    and return the chosen question'''
     question_list = list(trivia_dict.keys())
     chosen_question = random.choice(question_list)
     return chosen_question
 
 def get_answer(chosen_question):
+    '''Cast the chosen question into an input function to get the user's answer
+    reuturn the user's answer'''
     user_answer = input(chosen_question)
     return user_answer
 
@@ -33,7 +37,7 @@ def main():
     #create loop
     while True:
         #ask user a random question and get input
-        x = ask_question()
+        x = rand_question()
         #check if the answer is correct
         y = get_answer(x)
         check_answer(x,y)
@@ -42,6 +46,8 @@ def main():
             continue
         if play_again == 'n':
             break
+    print("Thank you for playing!")
+    print(f"Your final score is {points} points")
         #ask user if they would like to continue playing
             #if yes,repreat loop
             #if no, stop
