@@ -1,73 +1,316 @@
-# CSC110 Final Activities | Foundations Path
-
-The **Foundations** path ends with two individual components: a _final examination_ and a _Learning by Crafting_ activity. 
-
-The _final exam_ will be similar in style and structure to the midterm exam. The exam is take home, open note, and untimed. It will be given as a Moodle quiz, and will open on the evening of Monday, December 14th, 2026. The exam period will close on **Tuesday, December 22, 2026, at 3:00 p.m.** 
-
-For _Learning by Crafting_, you’ll design two resources for a future CSC110 class: 
-
-1. a homework assignment
-2. an in-class activity. 
-
-Choose topics you found challenging. Writing instructions, anticipating common mistakes, and working through your own materials will help you strengthen your understanding and prepare for the final exam.
-
-Complete both components individually. The deadlines and submission instructions below are for Learning by Crafting.
-
-## What you’ll create
-
-| Artifact | What to include |
-|---|---|
-| **Homework assignment** | Student instructions in the style of CSC110 homework, measurable learning outcomes, starter code that shows where students should write docstrings, and a complete example solution. |
-| **In-class activity** | An instructor guide with learning goals, a materials list, and directions for running the activity. Include the materials students will use, such as slides, a handout, a worksheet, or a physical manipulative. |
-
-Design the homework so students can solve it in more than one way. Aim for a task a typical CSC110 student can complete by writing **20–30 lines of code**, excluding comments and docstrings. Comment your example solution and write a docstring for every function in it.
-
-Choose a **different topic** for the in-class activity. Give students something to do with the concept, such as tracing a loop, explaining why a function behaves unexpectedly, or comparing two approaches. Design the activity so the instructor can see what students understand and where they are getting stuck.
-
-Use GitHub to track your work. You may use additional imports, algorithms, or modules if you can explain how they support the assignment. If you copy a block of code, mark its boundaries with comments, cite the original source next to the block, and include the source in the references at the top of the file.
-
-## Deadlines
-
-| What’s due | Deadline |
-|---|---|
-| Proposal | Monday, November 16, 2026 |
-| Design | Monday, November 23, 2026 |
-| Prototype I | Monday, November 30, 2026 |
-| Prototype II | Monday, December 7, 2026 |
-| Demo Day (optional) | Monday, December 14, 2026 |
-| Final submission | **Tuesday, December 22, 2026, at 3:00 p.m.** |
-
-The final submission deadline is firm.
-
-## Proposal
-
-Use the proposal form linked on Moodle.
-
-Propose two topics from this list: **functions, conditionals, loops, nested loops, strings, and lists**. For each topic, include:
-
-- Two possible learning outcomes for a homework assignment. Use observable verbs from Bloom’s Taxonomy, such as *trace*, *write*, or *debug*.
-- Two common mistakes or misconceptions an in-class activity could help students recognize and address.
-
-## Design
-
-Create a pdf that includes:
-
-- **Topic choices.** Identify which topic you’ll use for the homework and which you’ll use for the in-class activity.
-- **Homework plan.** Describe the overall task and the three or four smaller tasks students will complete to accomplish it.
-- **Activity plan.** Describe what students will do, outline at least two prompts or steps, and explain how they will help surface or address the mistakes or misconceptions you identified.
-- **GitHub progress.** Include a screenshot of your repository, created through the final project assignment on GitHub, showing at least two commits. Edits to Markdown files count.
-
-## Prototypes and final submission
+# Assignment 04: Loop exercises
 
 
-For each prototype and the final submission, commit and push your work to GitHub, then submit your repository through the corresponding Gradescope assignment. Your repository should contain the current versions of both artifacts, all files needed to run your code, and a `README.md`. Use the README to list the homework learning outcomes and the mistakes or misconceptions addressed by the activity. Explain how to run the code and where to find the activity materials.
+**Due: As listen on course schedule**
 
-Keep the starter code (for example, `[Name]_HW.py`) separate from the example solution. Include any supporting Python files, images, or other materials. If your activity uses a physical manipulative, include a digital copy or enough information for an instructor to reproduce it.
+*Note: Homework Assignment 4 should be completed individually.*
 
-| Milestone | What to submit |
-|---|---|
-| **Prototype I** | A working draft of the homework’s core task and a first version of the activity’s main exercise or prompts. Include a brief outline of how the instructor will run the activity. |
-| **Prototype II · Homework** | Submit a near-complete draft with the learning outcomes, full student instructions, draft starter code, and a draft or detailed outline of the example solution. A reader should be able to follow the assignment from start to finish. |
-| **Prototype II · In-class activity** | Submit a near-complete draft with the learning goals, materials list, step-by-step instructor guide, and draft student materials for each step. Include notes on what student responses or actions would reveal about the misconceptions you identified. A reader should be able to walk through the activity from start to finish. |
-| **Demo Day** | Bring a near-complete version of your materials. Be ready to show how students would get started on the homework or walk through part of the activity. |
-| **Final submission** | The complete homework instructions, learning outcomes, starter code, and working example solution. Include the finished instructor guide, student materials, README, and supporting files. |
+# Objective
+You will complete three functions with loops that accomplish 3 specific tasks. In addition, you need to fill out two functions of your own design.
+
+This homework has no "theme", it's just three different exercises and two self-designed functions.
+
+For this homework you need to complete four tasks:
+
+  1. Fill out the `check_text` function.
+  2. Fill out the `check_greater` function.
+  3. Fill out the `get_special_numbers` function.
+  4. Design and fill out the `my_for_loop` function as well as the `my_while_loop` function.
+
+So you understand what we are shooting for, an example run looks like this:
+```
+Give me a sentence: No secret word here
+Try again
+Give me a sentence: using the word Dog
+You used the word "dog" or the word "Dog"!
+Give me a first integer: 2
+Give me a second integer: 2
+Try again
+Give me a first integer: 3
+Give me a second integer: 5
+Second is Greater
+Done
+3
+9
+21
+27
+33
+39
+Give me a string: hello
+h is a consonant
+e is a vowel
+l is a consonant
+l is a consonant
+o is a vowel
+Choose one option: a, b, or c: a
+Choose one option: a, b, or c: d
+try again
+Choose one option: a, b, or c: b
+Goodbye
+The End
+```
+
+You only need to complete the functions. The `main` is provided for you and it takes care of all the printouts except the success or error messages we require you to print (more on that below).
+
+You need to add the DocStrings below every function as well as small but informative comments explaining your logic.
+
+# A Note on passing the tests
+
+Any tests are very strict with respect to the format of requested prompts and printouts so pay attention to exactly what is requested and replicate it as exactly as possible.
+
+
+# Theory reminders
+
+## The keyword `break`
+
+If you use the keyword `break` inside a loop, this will immediately terminate the loop and the execution will continue in the step immediately following the loop (if there is one).
+
+
+## The keyword `continue`
+
+If you use the keyword `continue` inside a loop, this will immediately jump to the next iteration of the loop, skipping anything not executed so far in the body of the loop and jumping to the top again. If inside a for loop, this will mean jumping to the next iteration (and the next iterator value).
+
+## The global variable `secret_word`
+
+The variable `secret_word` is declred at the top and outside any function. This makes it a member of the **global context** and visible to all functions.
+
+  * This variable is initialized with the provided word "food" but can be set to any secret word. Testing coes not depend on any particular word, so feel free to change it for testing.
+
+
+## Task 1: check_text
+
+### define the function
+
+The objective of this function is to read read text from the user and then check three conditions.
+
+  * If the user inputs text that uses the secret word `secret_word`, then the function should print out the following message: `You used the secret word!`. Note that the message shown is what should appear on the terminal, it's not necessarily how you construct the string that you print.
+  * If the user inputs text that uses the word `dog` or the word `Dog`, then the function should print out the following message: `You used the word "dog" or the word "Dog"!`. Note that the message shown is what should appear on the terminal, it's not necessarily how you construct the string that you print. In particular, you will need to print double quotes inside a string, which will require that you escape them using this notation: `\"` every time you wish to place them inside a string.
+  * If the user inputs text that does not use the secret word or the words `dog` or `Dog`, it should print the message `Try again` and it should run the whole body of the loop again. This is shown in the example output shown above.
+
+### Notes:
+
+This function does not need input parameters and does not return anything.
+Also, you do not need to do input checking. If the user inputs a bad input (like a float instead of an int), that's on them. In this homework, just concentrate on the stated objectives.
+
+## Task 2: check_greater
+
+### define the function
+
+The purpose of check_greater function is to get two integers from te user (you decide what prompts to use), and compare them. There are three cases of what can happen:
+
+  * If the first integer is greater than the second, your function should print `First is Greater`.
+  * If the second integer is greater than the first, your function should print `Second is Greater`.
+  * If the integers are equal, your function should print `Try again` and repeat the body of the loop. This is shown in the example output shown above.
+
+### Notes:
+
+This function does not need input parameters and does not return anything.
+Also, you do not need to do input checking. If the user inputs a bad input (like a float instead of an int), that's on them. In this homework, just concentrate on the stated objectives.
+
+
+## Task 3: get_special_numbers
+
+### define the function
+
+The purpose of get_special_numbers function is to use a for loop to examine each and every number between 1 and 40 and either print it (each in its own line) or skip it, depending on three criteria.
+
+  * If the number is even, it should be discarded
+  * If the number is not a mltiple of 3, it should be discarded.
+  * If the number is a multiple of 5, it should be discarded.
+  * Otherwise, you should print the value (as an integer)
+
+### Notes:
+
+This function does not need input parameters and does not return anything.
+Also, you do not need to do input checking. If the user inputs a bad input (like a float instead of an int), that's on them. In this homework, just concentrate on the stated objectives.
+
+## Task 4: my_for_loop and my_while_loop functions
+
+These are self-desig functions that take no inputs.
+
+### my_for_loop
+
+The function has to ask for a string from the user. If the string length (use the `len` function) is not in the range [2,5] (between 2 and 5 inclusive), or if the string has spaces, then the function should immediately return.
+If the word is of a valid length, then the function should print one of the following things:
+  * if the letter is a vowel, it should print: `"letter <let> is a vowel"` (where `<let>` is the letter in question)
+  * if the letter is a consonant, it should print: `"letter <let> is a consonant"` (where `<let>` is the letter in question)
+
+### my_while_loop
+The function should offer the user three choices, where the user needs to input one of three letters: `a`, `b`, or `c`.
+  * if the user selects `a`, the menu should repeat.
+  * if the user selects `b`, the function should print `"Goodbye"` and return.
+  * if the user selects `c`, the program should exit immediately.
+  * if any other letter is selected, the loop should print `"try again"` and the menu should repeat.
+
+# Output Examples
+
+
+## A: Secret word used, first number greater, "hello", a, d, b
+
+```
+Give me a sentence: I love food
+You used the secret word!
+Give me a first integer: 4
+Give me a second integer: 3
+First is Greater
+Done
+3
+9
+21
+27
+33
+39
+Give me a string: hello
+h is a consonant
+e is a vowel
+l is a consonant
+l is a consonant
+o is a vowel
+Choose one option: a, b, or c: a
+Choose one option: a, b, or c: d
+try again
+Choose one option: a, b, or c: b
+Goodbye
+The End
+```
+
+### B: word `dog` used, second number greater, "hello", a, d, b
+
+```
+Give me a sentence: my dog is better than yours
+You used the word "dog" or the word "Dog"!
+Give me a first integer: 2
+Give me a second integer: 7
+Second is Greater
+Done
+3
+9
+21
+27
+33
+39
+Give me a string: hello
+h is a consonant
+e is a vowel
+l is a consonant
+l is a consonant
+o is a vowel
+Choose one option: a, b, or c: a
+Choose one option: a, b, or c: d
+try again
+Choose one option: a, b, or c: b
+Goodbye
+The End
+```
+
+### C: word `Dog` used, first number greater, "hello", a, d, b
+
+```
+Give me a sentence: Dogma is a so-so movie
+You used the word "dog" or the word "Dog"!
+Give me a first integer: 7
+Give me a second integer: 1
+First is Greater
+Done
+3
+9
+21
+27
+33
+39
+Give me a string: hello
+h is a consonant
+e is a vowel
+l is a consonant
+l is a consonant
+o is a vowel
+Choose one option: a, b, or c: a
+Choose one option: a, b, or c: d
+try again
+Choose one option: a, b, or c: b
+Goodbye
+The End
+```
+
+### D: Try again first, then `Dog`, then numbers equal (twice), Second greater, "hello", a, d, b
+
+```
+Give me a sentence: no secret words here
+Try again
+Give me a sentence: Yak is a Dog with capital D
+You used the word "dog" or the word "Dog"!
+Give me a first integer: 3
+Give me a second integer: 3
+Try again
+Give me a first integer: 4
+Give me a second integer: 4
+Try again
+Give me a first integer: 5
+Give me a second integer: 8
+Second is Greater
+Done
+3
+9
+21
+27
+33
+39
+Give me a string: hello
+h is a consonant
+e is a vowel
+l is a consonant
+l is a consonant
+o is a vowel
+Choose one option: a, b, or c: a
+Choose one option: a, b, or c: d
+try again
+Choose one option: a, b, or c: b
+Goodbye
+The End
+```
+
+### E: word `Dog` used, first number greater, "hi there"
+
+```
+Give me a sentence: Dogma is a so-so movie
+You used the word "dog" or the word "Dog"!
+Give me a first integer: 7
+Give me a second integer: 1
+First is Greater
+Done
+3
+9
+21
+27
+33
+39
+Give me a string: hi there
+```
+
+### F: word `Dog` used, first number greater, "hello", a, d, c
+
+```
+Give me a sentence: Dogma is a so-so movie
+You used the word "dog" or the word "Dog"!
+Give me a first integer: 7
+Give me a second integer: 1
+First is Greater
+Done
+3
+9
+21
+27
+33
+39
+Give me a string: hello
+h is a consonant
+e is a vowel
+l is a consonant
+l is a consonant
+o is a vowel
+Choose one option: a, b, or c: a
+Choose one option: a, b, or c: d
+try again
+Choose one option: a, b, or c: c
+```
+
