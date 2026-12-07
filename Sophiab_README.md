@@ -65,9 +65,10 @@ Construct a main that continues calling each function in order, with the appropr
  * After the user is done playing, print "Thank you for playing!" and "Your final score is <points> points"
 
 # Class activity: Files
+Learning Goals: This activity aims to address some common mistakes regarding appending and writing to files. 
 
 # Mistakes and Misconceptions
-This activity aims to address some common mistakes regarding appending and writing to files. When a file is opened in append mode, anything that is written is added on to the end of the file. It is important for students to understand that the text is added on to the last line of the file rather than a new line. Students may get confused about whether they should use write or append mode, since they can both be used to write to a file. This activity emphasizes that anything written in append mode is added on to the original file contents while the text written in write mode replaces the original contents. Another mistake that this activity addresses is trying to read the contents of a file while in write/append mode. In order to get the correct answers, students will need to recognize these common mistakes in the given answer choices. 
+When a file is opened in append mode, anything that is written is added on to the end of the file. It is important for students to understand that the text is added on to the last line of the file rather than a new line. Students may get confused about whether they should use write or append mode, since they can both be used to write to a file. This activity emphasizes that anything written in append mode is added on to the original file contents while the text written in write mode replaces the original contents. Another mistake that this activity addresses is trying to read the contents of a file while in write/append mode. In order to get the correct answers, students will need to recognize these common mistakes in the given answer choices. 
 
 ## Students Responses
 Question 1
@@ -78,5 +79,13 @@ Question 1
  Question 2
   * Option 1: The student correctly recognized that the file should be opened in write mode, in order to replace the existing text. They also knew what text to write to the file. However, they did not catch that the file could not be read because the file was opened in write mode. Students who chose this response should be reminded that write/append mode only allows you to write to a file and it must be opened in a different mode to read it ('r', 'w+', 'a+').
   * Option 2: This code uses write mode, however, it attempts to edit the grade in place instead of rewriting the grades. Since "80" is the only thing written to the file, the print out will just be "80". Students should be reminded that anything written in write mode replaces the previous file contents, write mode can not be used to edit a specific part of a file.
-  * Option 3: The student was able to correctly identify the code that results in the given printout. Since Jack's previous grade had to be replaced with a new one, the file needed to be opened in write mode. Write mode deletes the previous contents so everyones' grade needed to be written to the file. Unlike the first response option, this code closes the file after writing to it and opens it in read mode so that the contents could be read and printed.        
+  * Option 3: The student was able to correctly identify the code that results in the given printout. Since Jack's previous grade had to be replaced with a new one, the file needed to be opened in write mode. Write mode deletes the previous contents so everyones' grade needed to be written to the file. Unlike the first response option, this code closes the file after writing to it and opens it in read mode so that the contents could be read and printed.
+
+## Material List
+  * Paper worksheet
+
+## Instructor Guide
+  *The instructor should begin by handing out the worksheet to the class. Students should be given 10 minutes to work through the problems.
+  * After the students complete the problems, allow time for discussion (~2 minutes) about what they think the answers are.
+  * Finally, go through each of the answer options. The instructor should explain why each answer is either right/wrong (see student response section above) and correct any common mistakes that are found in the answers.  
 
