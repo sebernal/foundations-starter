@@ -1,62 +1,29 @@
-# Assignment 04: Loop exercises
-
-
-**Due: As listen on course schedule**
-
-*Note: Homework Assignment 4 should be completed individually.*
+# Homework: Dictionaries
 
 # Objective
-You will complete three functions with loops that accomplish 3 specific tasks. In addition, you need to fill out two functions of your own design.
-
-This homework has no "theme", it's just three different exercises and two self-designed functions.
+Students will create a trivia game given a dictionary of questions and answers. They will ask user's to 
+answer a random question and check if their response is correct. 
 
 For this homework you need to complete four tasks:
 
-  1. Fill out the `check_text` function.
-  2. Fill out the `check_greater` function.
-  3. Fill out the `get_special_numbers` function.
-  4. Design and fill out the `my_for_loop` function as well as the `my_while_loop` function.
+  1. Fill out the `rand_question` function.
+  2. Fill out the `get_answer` function.
+  3. Fill out the `check_answer` function.
+  4. Fill out the `main` function. 
 
-So you understand what we are shooting for, an example run looks like this:
+An example print out looks like this:
 ```
-Give me a sentence: No secret word here
-Try again
-Give me a sentence: using the word Dog
-You used the word "dog" or the word "Dog"!
-Give me a first integer: 2
-Give me a second integer: 2
-Try again
-Give me a first integer: 3
-Give me a second integer: 5
-Second is Greater
-Done
-3
-9
-21
-27
-33
-39
-Give me a string: hello
-h is a consonant
-e is a vowel
-l is a consonant
-l is a consonant
-o is a vowel
-Choose one option: a, b, or c: a
-Choose one option: a, b, or c: d
-try again
-Choose one option: a, b, or c: b
-Goodbye
-The End
+What is the last month of the year? December
+Correct!
+You have 10 points!
+Would you like to play again? (y/n) y
+Who is the main character of the first hunger games movie?Peeta
+Incorrect!
+You still have 10 points.
+Would you like to play again?n
+Thank you for playing!
+Your final score is 10 points 
 ```
-
-You only need to complete the functions. The `main` is provided for you and it takes care of all the printouts except the success or error messages we require you to print (more on that below).
-
-You need to add the DocStrings below every function as well as small but informative comments explaining your logic.
-
-# A Note on passing the tests
-
-Any tests are very strict with respect to the format of requested prompts and printouts so pay attention to exactly what is requested and replicate it as exactly as possible.
 
 
 # Theory reminders
@@ -77,20 +44,16 @@ The variable `secret_word` is declred at the top and outside any function. This 
   * This variable is initialized with the provided word "food" but can be set to any secret word. Testing coes not depend on any particular word, so feel free to change it for testing.
 
 
-## Task 1: check_text
+## Task 1: rand_question
 
 ### define the function
 
-The objective of this function is to read read text from the user and then check three conditions.
+This function should select a random question from the given dictionary and return the chosen question.
 
-  * If the user inputs text that uses the secret word `secret_word`, then the function should print out the following message: `You used the secret word!`. Note that the message shown is what should appear on the terminal, it's not necessarily how you construct the string that you print.
-  * If the user inputs text that uses the word `dog` or the word `Dog`, then the function should print out the following message: `You used the word "dog" or the word "Dog"!`. Note that the message shown is what should appear on the terminal, it's not necessarily how you construct the string that you print. In particular, you will need to print double quotes inside a string, which will require that you escape them using this notation: `\"` every time you wish to place them inside a string.
-  * If the user inputs text that does not use the secret word or the words `dog` or `Dog`, it should print the message `Try again` and it should run the whole body of the loop again. This is shown in the example output shown above.
-
-### Notes:
-
-This function does not need input parameters and does not return anything.
-Also, you do not need to do input checking. If the user inputs a bad input (like a float instead of an int), that's on them. In this homework, just concentrate on the stated objectives.
+  * In the rand_question function, remove the return line and write your code there. 
+  * Create a list of dictionary keys (hint: There is a built in method for viewing keys) and save this in the variable `question_list` 
+  * Select a random question from the list using random.choice(), and save in the variable `chosen_question`
+  * Return the `chosen_question`
 
 ## Task 2: check_greater
 
