@@ -25,60 +25,30 @@ Thank you for playing!
 Your final score is 10 points 
 ```
 
-
-# Theory reminders
-
-## The keyword `break`
-
-If you use the keyword `break` inside a loop, this will immediately terminate the loop and the execution will continue in the step immediately following the loop (if there is one).
-
-
-## The keyword `continue`
-
-If you use the keyword `continue` inside a loop, this will immediately jump to the next iteration of the loop, skipping anything not executed so far in the body of the loop and jumping to the top again. If inside a for loop, this will mean jumping to the next iteration (and the next iterator value).
-
-## The global variable `secret_word`
-
-The variable `secret_word` is declred at the top and outside any function. This makes it a member of the **global context** and visible to all functions.
-
-  * This variable is initialized with the provided word "food" but can be set to any secret word. Testing coes not depend on any particular word, so feel free to change it for testing.
-
-
 ## Task 1: rand_question
 
 ### define the function
 
-This function should select a random question from the given dictionary and return the chosen question.
+This function selects a random key from the given dictionary and returns the chosen question.
 
   * In the rand_question function, remove the return line and write your code there. 
   * Create a list of dictionary keys (hint: There is a built in method for viewing keys) and save this in the variable `question_list` 
   * Select a random question from the list using random.choice(), and save in the variable `chosen_question`
-  * Return the `chosen_question`
+  * Return `chosen_question`
 
-## Task 2: check_greater
+## Task 2: get_answer
 
-### define the function
+This function collects the user's answer to the randomly chosen question.
 
-The purpose of check_greater function is to get two integers from te user (you decide what prompts to use), and compare them. There are three cases of what can happen:
+  * Use the input function to get the user's response to the `chosen_question`. Save this in the variable `user_answer`
+  * Return `user_answer`
 
-  * If the first integer is greater than the second, your function should print `First is Greater`.
-  * If the second integer is greater than the first, your function should print `Second is Greater`.
-  * If the integers are equal, your function should print `Try again` and repeat the body of the loop. This is shown in the example output shown above.
+## Task 3: check_answer
 
-### Notes:
+Check if the user's answer the same as the question's corresponding dictionary value. 
 
-This function does not need input parameters and does not return anything.
-Also, you do not need to do input checking. If the user inputs a bad input (like a float instead of an int), that's on them. In this homework, just concentrate on the stated objectives.
-
-
-## Task 3: get_special_numbers
-
-### define the function
-
-The purpose of get_special_numbers function is to use a for loop to examine each and every number between 1 and 40 and either print it (each in its own line) or skip it, depending on three criteria.
-
-  * If the number is even, it should be discarded
-  * If the number is not a mltiple of 3, it should be discarded.
+  * Construct a for loop that goes through each key and value pair in trivia_dict. 
+  * For each key, check if the key is the same as the `chosen_question`. If it is not, continue going through the loop. 
   * If the number is a multiple of 5, it should be discarded.
   * Otherwise, you should print the value (as an integer)
 
