@@ -62,5 +62,12 @@ Construct a main that continues calling each function in order, with the appropr
  * Call the `get_answer` function, using the output of `rand_question` as an argument. Save the output in a new variable/
  * Call the `check_answer` function. The arguments should be the output of `rand_question` and `get_answer`, respectively.
  * Use the input function to ask participants if they would like to play again (specify the response options you are looking for). If the user wants to keep playing then continue the loop, if they want to stop playing then stop the loop.
- * After the user is done playing, print "Thank you for playing!" and "Your final score is <points> points" 
+ * After the user is done playing, print "Thank you for playing!" and "Your final score is <points> points"
+
+# Class activity: Files
+
+# Mistakes and Misconceptions
+This activity aims to address some common mistakes regarding appending and writing to files. When a file is opened in append mode, anything that is written is added on to the end of the file. It is important for students to understand that the text is added on to the last line of the file rather than a new line. Students may get confused about whether they should use write or append mode, since they can both be used to write to a file. This activity emphasizes that anything written in append mode is added on to the original file contents while the text written in write mode replaces the original contents. Another mistake that this activity addresses is trying to read the contents of a file while in write/append mode. In order to get the correct answers, students will need to recognize these common mistakes in the given answer choices. 
+
+
 
