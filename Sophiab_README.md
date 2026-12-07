@@ -87,7 +87,7 @@ Question 1
   * Paper worksheet
 
 ## Instructor Guide
-  *The instructor should begin by handing out the worksheet to the class. Students should be given 10 minutes to work through the problems.
+  * The instructor should begin by handing out the worksheet to the class. Students should be given 10 minutes to work through the problems.
   * After the students complete the problems, allow time for discussion (~2 minutes) about what they think the answers are.
   * Finally, go through each of the answer options. The instructor should explain why each answer is either right/wrong (see student response section above) and correct any common mistakes that are found in the answers.  
 
