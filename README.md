@@ -2,7 +2,10 @@
 
 # Objective
 Students will create a trivia game given a dictionary of questions and answers. They will ask user's to 
-answer a random question and check if their response is correct. 
+answer a random question and check if their response is correct.
+
+# Learning Outcomes
+This homework will help students get familiar with iterating over dictionaries and using built-in methods to view different parts of the dictionary.  
 
 For this homework you need to complete four tasks:
 
@@ -48,200 +51,18 @@ This function collects the user's answer to the randomly chosen question.
 Check if the user's answer the same as the question's corresponding dictionary value. 
 
   * Construct a for loop that goes through each key and value pair in trivia_dict. 
-  * For each key, check if the key is the same as the `chosen_question`. If it is not, continue going through the loop. 
+  * For each key, check if the key is the same as the `chosen_question`. If it is not, continue going through the loop.
+  * If the key is the `chosen_question`, check if the corresponding dictionary value is the same as `user_answer`. If it is not print "Incorrect" and "You still have <points> points." in separate print statements. 
+  * If the `user_answer` is the same as the dictionary value, add 10 to the variable `points`. Print "Correct!" and "You have <points> points!" in separate print statements.   
+  
+## Task 4: main
 
-### Notes:
+Construct a main that continues calling each function in order, with the appropriate arguments, until the user chooses to stop playing. 
 
-This function does not need input parameters and does not return anything.
-Also, you do not need to do input checking. If the user inputs a bad input (like a float instead of an int), that's on them. In this homework, just concentrate on the stated objectives.
-
-## Task 4: my_for_loop and my_while_loop functions
-
-These are self-desig functions that take no inputs.
-
-### my_for_loop
-
-The function has to ask for a string from the user. If the string length (use the `len` function) is not in the range [2,5] (between 2 and 5 inclusive), or if the string has spaces, then the function should immediately return.
-If the word is of a valid length, then the function should print one of the following things:
-  * if the letter is a vowel, it should print: `"letter <let> is a vowel"` (where `<let>` is the letter in question)
-  * if the letter is a consonant, it should print: `"letter <let> is a consonant"` (where `<let>` is the letter in question)
-
-### my_while_loop
-The function should offer the user three choices, where the user needs to input one of three letters: `a`, `b`, or `c`.
-  * if the user selects `a`, the menu should repeat.
-  * if the user selects `b`, the function should print `"Goodbye"` and return.
-  * if the user selects `c`, the program should exit immediately.
-  * if any other letter is selected, the loop should print `"try again"` and the menu should repeat.
-
-# Output Examples
-
-
-## A: Secret word used, first number greater, "hello", a, d, b
-
-```
-Give me a sentence: I love food
-You used the secret word!
-Give me a first integer: 4
-Give me a second integer: 3
-First is Greater
-Done
-3
-9
-21
-27
-33
-39
-Give me a string: hello
-h is a consonant
-e is a vowel
-l is a consonant
-l is a consonant
-o is a vowel
-Choose one option: a, b, or c: a
-Choose one option: a, b, or c: d
-try again
-Choose one option: a, b, or c: b
-Goodbye
-The End
-```
-
-### B: word `dog` used, second number greater, "hello", a, d, b
-
-```
-Give me a sentence: my dog is better than yours
-You used the word "dog" or the word "Dog"!
-Give me a first integer: 2
-Give me a second integer: 7
-Second is Greater
-Done
-3
-9
-21
-27
-33
-39
-Give me a string: hello
-h is a consonant
-e is a vowel
-l is a consonant
-l is a consonant
-o is a vowel
-Choose one option: a, b, or c: a
-Choose one option: a, b, or c: d
-try again
-Choose one option: a, b, or c: b
-Goodbye
-The End
-```
-
-### C: word `Dog` used, first number greater, "hello", a, d, b
-
-```
-Give me a sentence: Dogma is a so-so movie
-You used the word "dog" or the word "Dog"!
-Give me a first integer: 7
-Give me a second integer: 1
-First is Greater
-Done
-3
-9
-21
-27
-33
-39
-Give me a string: hello
-h is a consonant
-e is a vowel
-l is a consonant
-l is a consonant
-o is a vowel
-Choose one option: a, b, or c: a
-Choose one option: a, b, or c: d
-try again
-Choose one option: a, b, or c: b
-Goodbye
-The End
-```
-
-### D: Try again first, then `Dog`, then numbers equal (twice), Second greater, "hello", a, d, b
-
-```
-Give me a sentence: no secret words here
-Try again
-Give me a sentence: Yak is a Dog with capital D
-You used the word "dog" or the word "Dog"!
-Give me a first integer: 3
-Give me a second integer: 3
-Try again
-Give me a first integer: 4
-Give me a second integer: 4
-Try again
-Give me a first integer: 5
-Give me a second integer: 8
-Second is Greater
-Done
-3
-9
-21
-27
-33
-39
-Give me a string: hello
-h is a consonant
-e is a vowel
-l is a consonant
-l is a consonant
-o is a vowel
-Choose one option: a, b, or c: a
-Choose one option: a, b, or c: d
-try again
-Choose one option: a, b, or c: b
-Goodbye
-The End
-```
-
-### E: word `Dog` used, first number greater, "hi there"
-
-```
-Give me a sentence: Dogma is a so-so movie
-You used the word "dog" or the word "Dog"!
-Give me a first integer: 7
-Give me a second integer: 1
-First is Greater
-Done
-3
-9
-21
-27
-33
-39
-Give me a string: hi there
-```
-
-### F: word `Dog` used, first number greater, "hello", a, d, c
-
-```
-Give me a sentence: Dogma is a so-so movie
-You used the word "dog" or the word "Dog"!
-Give me a first integer: 7
-Give me a second integer: 1
-First is Greater
-Done
-3
-9
-21
-27
-33
-39
-Give me a string: hello
-h is a consonant
-e is a vowel
-l is a consonant
-l is a consonant
-o is a vowel
-Choose one option: a, b, or c: a
-Choose one option: a, b, or c: d
-try again
-Choose one option: a, b, or c: c
-```
+ * Delete `pass` and write your code inside the given while loop.
+ * Call the rand_question function and save the output in a variable.
+ * Call the get_answer function, using the output of rand_question as an argument. Save the output in a new variable/
+ * Call the check_answer function. The arguments should be the output of rand_question and get_answer, respectively.
+ * Use the input function to ask participants if they would like to play again (specify the response options you are looking for). If the user wants to keep playing then continue the loop, if they want to stop playing then stop the loop.
+ * After the user is done playing, print "Thank you for playing!" and "Your final score is <points> points" 
 
