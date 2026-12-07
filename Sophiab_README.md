@@ -1,8 +1,7 @@
 # Homework: Dictionaries
 
 # Objective
-Students will create a trivia game given a dictionary of questions and answers. They will ask user's to 
-answer a random question and check if their response is correct.
+Students will create a trivia game given a dictionary of questions and answers. They will ask users a random question and check if their response is correct.
 
 # Learning Outcomes
 This homework will help students get familiar with iterating over dictionaries and using built-in methods to view different parts of the dictionary.  
