@@ -30,7 +30,7 @@ Your final score is 10 points
 
 ## Task 1: rand_question
 
-This function selects a random key from the given dictionary and returns the chosen question.
+Select a random key from the given dictionary and return the chosen question.
 
   * In the rand_question function, remove `return` and write your code there. 
   * Create a list of dictionary keys (hint: There is a built in method for viewing keys) and save this in the variable `question_list` 
@@ -39,7 +39,7 @@ This function selects a random key from the given dictionary and returns the cho
 
 ## Task 2: get_answer
 
-This function collects the user's answer to the randomly chosen question.
+Collect the user's answer to the randomly chosen question.
 
   * Delete `Return` and instead write your code. 
   * Use the input function to get the user's response to the `chosen_question`. Save this in the variable `user_answer`
@@ -47,7 +47,7 @@ This function collects the user's answer to the randomly chosen question.
 
 ## Task 3: check_answer
 
-Check if the user's answer the same as the question's corresponding dictionary value. 
+Check if the user's answer is the same as the question's corresponding dictionary value. 
 
   * Delete `Return` and instead write your code.
   * Construct a for loop that goes through each key and value pair in trivia_dict. 
