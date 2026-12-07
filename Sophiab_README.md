@@ -32,7 +32,7 @@ Your final score is 10 points
 
 This function selects a random key from the given dictionary and returns the chosen question.
 
-  * In the rand_question function, remove the return line and write your code there. 
+  * In the rand_question function, remove `return` and write your code there. 
   * Create a list of dictionary keys (hint: There is a built in method for viewing keys) and save this in the variable `question_list` 
   * Select a random question from the list using random.choice(), and save in the variable `chosen_question`
   * Return `chosen_question`
@@ -41,6 +41,7 @@ This function selects a random key from the given dictionary and returns the cho
 
 This function collects the user's answer to the randomly chosen question.
 
+  * Delete `Return` and instead write your code. 
   * Use the input function to get the user's response to the `chosen_question`. Save this in the variable `user_answer`
   * Return `user_answer`
 
@@ -48,6 +49,7 @@ This function collects the user's answer to the randomly chosen question.
 
 Check if the user's answer the same as the question's corresponding dictionary value. 
 
+  * Delete `Return` and instead write your code.
   * Construct a for loop that goes through each key and value pair in trivia_dict. 
   * For each key, check if the key is the same as the `chosen_question`. If it is not, continue going through the loop.
   * If the key is the `chosen_question`, check if the corresponding dictionary value is the same as `user_answer`. If it is not print "Incorrect" and "You still have <points> points." in separate print statements. 
