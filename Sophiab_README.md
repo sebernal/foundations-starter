@@ -69,5 +69,9 @@ Construct a main that continues calling each function in order, with the appropr
 # Mistakes and Misconceptions
 This activity aims to address some common mistakes regarding appending and writing to files. When a file is opened in append mode, anything that is written is added on to the end of the file. It is important for students to understand that the text is added on to the last line of the file rather than a new line. Students may get confused about whether they should use write or append mode, since they can both be used to write to a file. This activity emphasizes that anything written in append mode is added on to the original file contents while the text written in write mode replaces the original contents. Another mistake that this activity addresses is trying to read the contents of a file while in write/append mode. In order to get the correct answers, students will need to recognize these common mistakes in the given answer choices. 
 
-
+## Students Responses
+Question 1
+ * Option 1: The students was able to correctly identify the code that results in the given printout. Since text was being added onto the original file contents the file should be opened in append mode. In append mode, the text is added directly after the last character so \n must be used to add the text to a new line.
+ * Option 2: The students chose write mode instead of append mode. This code will erase the original text and only print the new content. If students pick this option, it suggests that they are struggling to distinguish between the purpose of append and write mode. The instructor should clarify the difference between the two modes, if this option is picked.
+ * Option 3: The student was able to correctly identify the mode that the file should be opened in. However, they did not include \n to write the text on a different line. If this option is picked, the instructor should remind the students that, in append mode, the text is added wherever the cursor leaves off which is often directly after the last character.   
 
