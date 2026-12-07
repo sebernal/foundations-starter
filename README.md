@@ -30,8 +30,6 @@ Your final score is 10 points
 
 ## Task 1: rand_question
 
-### define the function
-
 This function selects a random key from the given dictionary and returns the chosen question.
 
   * In the rand_question function, remove the return line and write your code there. 
