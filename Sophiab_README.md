@@ -51,7 +51,7 @@ Check if the user's answer is the same as the question's corresponding dictionar
   * Delete `Return` and instead write your code.
   * Construct a for loop that goes through each key and value pair in trivia_dict. 
   * For each key, check if the key is the same as the `chosen_question`. If it is not, continue going through the loop.
-  * If the key is the `chosen_question`, check if the corresponding dictionary value is the same as `user_answer`. If it is not print "Incorrect" and "You still have <points> points." in separate print statements. 
+  * If the key is the `chosen_question`, check if the corresponding dictionary value is the same as `user_answer`. If it is not print "Incorrect" and "You still have < points > points." in separate print statements. 
   * If the `user_answer` is the same as the dictionary value, add 10 to the variable `points`. Print "Correct!" and "You have <points> points!" in separate print statements.   
   
 ## Task 4: main
