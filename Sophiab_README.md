@@ -52,7 +52,7 @@ Check if the user's answer is the same as the question's corresponding dictionar
   * Construct a for loop that goes through each key and value pair in trivia_dict. 
   * For each key, check if the key is the same as the `chosen_question`. If it is not, continue going through the loop.
   * If the key is the `chosen_question`, check if the corresponding dictionary value is the same as `user_answer`. If it is not print "Incorrect" and "You still have < points > points." in separate print statements. 
-  * If the `user_answer` is the same as the dictionary value, add 10 to the variable `points`. Print "Correct!" and "You have <points> points!" in separate print statements.   
+  * If the `user_answer` is the same as the dictionary value, add 10 to the variable `points`. Print "Correct!" and "You have < points > points!" in separate print statements.   
   
 ## Task 4: main
 
@@ -63,7 +63,7 @@ Construct a main that continues calling each function in order, with the appropr
  * Call the `get_answer` function, using the output of `rand_question` as an argument. Save the output in a new variable/
  * Call the `check_answer` function. The arguments should be the output of `rand_question` and `get_answer`, respectively.
  * Use the input function to ask participants if they would like to play again (specify the response options you are looking for). If the user wants to keep playing then continue the loop, if they want to stop playing then stop the loop.
- * After the user is done playing, print "Thank you for playing!" and "Your final score is <points> points"
+ * After the user is done playing, print "Thank you for playing!" and "Your final score is < points > points"
 
 # Class activity: Files
 
