@@ -73,22 +73,3 @@ This activity aims to address some common mistakes regarding appending and writi
 # Mistakes and Misconceptions
 Students commonly believe that, when a file is opened in append mode, anything written is added to a new line in the file. It is important for students to understand that the text is added on to the last line of the file rather than a new line. Additionally, students may get confused about whether they should use write or append mode, since they can both be used to write to a file. This activity emphasizes that anything written in append mode is added on to the original file contents while the text written in write mode replaces the original contents. Another mistake that this activity addresses is trying to read the contents of a file while in write/append mode. In order to get the correct answers, students will need to recognize these common mistakes in the given answer choices. 
 
-## Students Responses
-Question 1
- * Option 1: The student was able to correctly identify the code that results in the given printout. Since text was being added onto the original file contents the file should be opened in append mode. In append mode, the text is added directly after the last character so \n must be used to add the text to a new line.
- * Option 2: The student chose write mode instead of append mode. This code will erase the original text and only print the new content. If students pick this option, it suggests that they are struggling to distinguish between the purpose of append and write mode. The instructor should clarify the difference between the two modes, if this option is picked.
- * Option 3: The student was able to correctly identify the mode that the file should be opened in. However, they did not include \n to write the text on a different line. If this option is picked, the instructor should remind the students that, in append mode, the text is added to the end of the file contents.
-
- Question 2
-  * Option 1: The student correctly recognized that the file should be opened in write mode, in order to replace the existing text. They also knew what text to write to the file. However, they did not catch that the file could not be read because the file was opened in write mode. Students who chose this response should be reminded that write/append mode only allows you to write to a file and it must be opened in a different mode to read it ('r', 'w+', 'a+').
-  * Option 2: This code uses write mode, however, it attempts to edit the grade in place instead of rewriting the grades. Since "80" is the only thing written to the file, the print out will just be "80". Students should be reminded that anything written in write mode replaces the previous file contents, write mode can not be used to edit a specific part of a file.
-  * Option 3: The student was able to correctly identify the code that results in the given printout. Since Jack's previous grade had to be replaced with a new one, the file needed to be opened in write mode. Write mode deletes the previous contents so everyones' grade needed to be written to the file. Unlike the first response option, this code closes the file after writing to it and opens it in read mode so that the contents could be read and printed.
-
-## Material List
-  * Paper worksheet
-
-## Instructor Guide
-  * The instructor should begin by handing out the worksheet to the class. Students should be given 10 minutes to work through the problems.
-  * After the students complete the problems, allow time for discussion (~2 minutes) about what they think the answers are.
-  * Finally, go through each of the answer options. The instructor should explain why each answer is either right/wrong (see student response section above) and correct any common mistakes that are found in the answers.  
-
