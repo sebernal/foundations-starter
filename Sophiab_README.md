@@ -62,8 +62,11 @@ Construct a main that continues calling each function in order, with the appropr
  * Call the `rand_question` function and save the output in a variable.
  * Call the `get_answer` function, using the output of `rand_question` as an argument. Save the output in a new variable.
  * Call the `check_answer` function. The arguments should be the output of `rand_question` and `get_answer`, respectively.
- * Use the input function to ask participants if they would like to play again (specify the response options you are looking for). If the user wants to keep playing then continue the loop, if they want to stop playing then stop the loop.
- * After the user is done playing, print "Thank you for playing!" and "Your final score is < points > points"
+ * To ensure that the same question is not asked twice, remove `rand_question` from the dictionary (Note: Items can be removed from a dictionary using different built-in methods such as pop()).
+ * Next check if the dictionary is empty. If it is, print "You have answered all of the questions!" and break out of the loop. 
+ * If the dictionary is not empty, use the `input` function to ask participants if they would like to play again (specify the response options you are looking for).
+ * If the user wants to keep playing then continue the loop, if they want to stop playing then stop the loop.
+ * After the user is done playing, print "Thank you for playing!" and "Your final score is < points > points" on the same line.
 
 # Class activity: Files
 
