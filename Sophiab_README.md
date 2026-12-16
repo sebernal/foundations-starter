@@ -15,16 +15,15 @@ For this homework you need to complete four tasks:
 
 An example print out looks like this:
 ```
-What is the last month of the year? December
+What is the largest mammal?Blue Whale
 Correct!
 You have 10 points!
 Would you like to play again? (y/n) y
-Who is the main character of the first hunger games movie?Peeta
+Where were the 2000s Olympics held?Mexico
 Incorrect!
 You still have 10 points.
 Would you like to play again?n
-Thank you for playing!
-Your final score is 10 points 
+Thank you for playing! Your final score is 10 points. 
 ```
 
 ## Task 1: rand_question
