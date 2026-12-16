@@ -1,10 +1,10 @@
 import random
 trivia_dict = {
-    'What is the largest mammal?' : 'Blue Whale',
-    'Who is the main character of the first hunger games movie?' : 'Katniss Everdeen',
-    'What is the last month of the year?' : 'December',
-    'Where were the 2000s Olympics held?' : 'Australia',
-    'Who was the first president of the U.S.?' : 'George Washington'}
+    'What is the largest mammal?' : 'blue whale',
+    'Who is the main character of the first hunger games movie?' : 'katniss',
+    'What is the last month of the year?' : 'december',
+    'Where were the 2000s Olympics held?' : 'australia',
+    'Who was the first president of the U.S.?' : 'george washington'}
 points = 0
 
 #DO NOT MODIFY ABOVE THIS LINE
