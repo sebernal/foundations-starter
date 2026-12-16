@@ -1,10 +1,12 @@
 import random
 trivia_dict = {
     'What is the largest mammal?' : 'blue whale',
-    'Who is the main character of the first hunger games movie?' : 'katniss',
-    'What is the last month of the year?' : 'december',
+    'What is the first name of the main character in the first hunger games movie?' : 'katniss',
     'Where were the 2000s Olympics held?' : 'australia',
-    'Who was the first president of the U.S.?' : 'george washington'}
+    'Who was the first president of the U.S.?' : 'george washington',
+    'Which planet in our solar system has the most moons?' : 'saturn',
+    'What is the hardest natural substance on earth?' : 'diamond',
+    'What species of bird can fly backwards?' : 'hummingbird'}
 points = 0
 
 #DO NOT MODIFY ABOVE THIS LINE
@@ -32,6 +34,7 @@ def check_answer(): #two inputs, no output
 def main():
     '''Add your docstring here'''
     while True:
+        
         #TODO: Add your own code here
         pass
 
