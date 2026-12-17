@@ -18,13 +18,13 @@ def rand_question(): #No input, one output
     #TODO: Add your own code here
     return
 
-def get_answer(): #One input, one output 
+def get_answer(x): #One input, one output 
     '''Add your docstring here'''
     
     #TODO: Add your own code here
     return
 
-def check_answer(): #two inputs, no output
+def check_answer(x,y): #two inputs, no output
     '''Add your docstring here'''
     global points
     
