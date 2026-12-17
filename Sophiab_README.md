@@ -61,7 +61,7 @@ Construct a main that continues calling each function in order, with the appropr
  * Call the `rand_question` function and save the output in a variable.
  * Call the `get_answer` function, using the output of `rand_question` as an argument. Save the output in a new variable.
  * Call the `check_answer` function. The arguments should be the output of `rand_question` and `get_answer`, respectively.
- * To ensure that the same question is not asked twice, remove `rand_question` from the dictionary (Note: Items can be removed from a dictionary using different built-in methods such as pop()).
+ * To ensure that the same question is not asked twice, remove the randomly selected question from the dictionary (Note: Items can be removed from a dictionary using different built-in methods such as pop()).
  * Next, check if the dictionary is empty. If it is, print "You have answered all of the questions!" and stop the loop. 
  * If the dictionary is not empty, use the `input` function to ask participants if they would like to play again (specify the response options you are looking for).
  * If the user wants to keep playing then continue the loop, if they want to stop playing then stop the loop.
