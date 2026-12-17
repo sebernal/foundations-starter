@@ -70,7 +70,7 @@ Construct a main that continues calling each function in order, with the appropr
 # Class activity: Files
 
 # Learning Goals
-This activity aims to address some common mistakes regarding appending and writing to files. 
+This activity aims to address some common mistakes regarding appending and writing to files. After this activity students will be able to determine whether append or write mode is more appropriate for a given scenario. 
 
 # Mistakes and Misconceptions
 Students commonly believe that, when a file is opened in append mode, anything written is added to a new line in the file. It is important for students to understand that the text is added after the last character in the file. Additionally, students may get confused about whether they should use write or append mode, since they can both be used to write to a file. This activity emphasizes that anything written in append mode is added on to the original file contents while the text written in write mode replaces the original contents. Another mistake that this activity addresses is trying to read the contents of a file while in write/append mode. In order to get the correct answers, students will need to recognize these common mistakes in the given answer choices. 
