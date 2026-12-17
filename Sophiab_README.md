@@ -79,4 +79,5 @@ Students commonly believe that, when a file is opened in append mode, anything w
 This activity requires two materials:
 * A worksheet for the students to fill out
 * An instructor guide that provides the structure of the activity, an answer key, and explanations for why each question is right/wrong.
+
 The materials for this activity can be found in this github repository under the names `Sophiab_file_activity` and `Sophiab_instructor_guide`.
